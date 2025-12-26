@@ -1,0 +1,10 @@
+{
+  "name": "demomed-risk-scoring",
+  "version": "1.0.0",
+  "description": "Simple DemoMed Healthcare API assessment solution in Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "EMERY"
+}
